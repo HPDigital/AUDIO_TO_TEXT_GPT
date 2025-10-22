@@ -1,12 +1,9 @@
-# Python
+# Archivos y carpetas de Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
+*.pyo
+*.pyd
 .Python
-env/
-venv/
-ENV/
 build/
 develop-eggs/
 dist/
@@ -19,32 +16,40 @@ parts/
 sdist/
 var/
 wheels/
+pip-wheel-metadata/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
 
-# Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb_checkpoints
-
-# Environment variables
+# Entornos virtuales
 .env
-.env.local
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
 
-# IDE
-.vscode/
+# Herramientas y caches
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# IDEs/editores
 .idea/
-*.swp
-*.swo
-*~
+.vscode/
+*.code-workspace
 
-# OS
+# SO
 .DS_Store
 Thumbs.db
 
-# Data files
-*.csv
-*.xlsx
-*.xls
-*.db
-*.sqlite
+# Archivos temporales del programa
+.tmp_chunks/
+*.audio.mp3
+
